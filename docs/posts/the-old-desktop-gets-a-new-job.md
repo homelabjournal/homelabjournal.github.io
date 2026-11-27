@@ -8,13 +8,13 @@ draft: true
 
 # The old desktop gets a new job
 
-The old family desktop had been sitting in the study running Windows 7, loud and mostly unused. Instead of throwing it out, we gave it a few cheap upgrades and a new job: it's now the machine we're building Linux From Scratch on, one package at a time.
+Our old desktop was still running Windows 7, with a graphics card loud enough to notice from across the room. Instead of throwing it out, we gave it a few cheap upgrades and a new job: it's now the machine we're building Linux From Scratch on, one package at a time.
 
 <!-- more -->
 
 ## What we started with
 
-It's a tower from around 2009: an Asus board with an Intel i5-750, 4GB of memory, a Radeon graphics card that sounded like a hairdryer, and a huge tower cooler left over from overclocking days. The board's own network port died years ago, so it already had a network card added. Three drives were inside, one of which we didn't know about until we opened it up (more on that below).
+It's a tower from around 2009: an Asus board with an Intel i5-750, 4GB of memory, a loud Radeon graphics card, and a huge tower cooler left over from overclocking days. The board's own network port died years ago, so it already had a network card added. Three drives were inside, one of which we didn't know about until we opened it up (more on that below).
 
 Before anything else, everything worth keeping came off its drives and onto the NAS. That was part of the [documents round-up](documents-7000-files-down-to-540.md), so every drive was clear to wipe.
 
@@ -30,7 +30,7 @@ The rule was to spend about £60 on used parts from eBay and stop there.
 - **16GB of memory** in place of 4GB. The listing described two 8GB sticks, which this board can't use reliably, so the first job was counting what turned up: four 4GB sticks, exactly what we needed.
 - **A used Samsung 860 PRO SSD** for LFS itself. Its health report says about four years of being switched on, with around 15% of its life used.
 - **A new tower cooler** in place of the old giant, which only existed for overclocking.
-- **A fanless graphics card** (a GeForce GT 1030) in place of the loud Radeon. With no fan on the card, the case's own exhaust fans went back in, set low. The difference in noise is huge.
+- **A fanless graphics card** (a GeForce GT 1030) in place of the loud Radeon. With no fan on the card, the case's own exhaust fans went back in, set low. It's much quieter.
 
 The order mattered as much as the parts. The board's last BIOS update went on first, while the old chip was still fitted, because the new chip needs it. Then the new parts, and then **every part was tested before anything was built on it**:
 
@@ -48,9 +48,9 @@ The board is from about 2009 and so is its coin battery. If that dies, every set
 
 ## Things that bit us
 
-**A drive we didn't know about.** There was a 240GB SSD in the case nobody remembered. It became the most useful drive in the machine.
+**A drive we didn't know about.** There was a 240GB SSD in the case nobody remembered. It became the drive that the build runs from.
 
-**Not enough screws.** The drives had to wait a day for a screw kit, and that kit has been useful ever since.
+**Not enough screws.** The drives had to wait a day for a screw kit to arrive.
 
 **A USB stick that lied.** The installer download checked out fine, but the stick written from it failed the installer's own media check partway through. Writing it again a different way and reading it back to compare fixed it. Lesson: check the stick, not just the download.
 
