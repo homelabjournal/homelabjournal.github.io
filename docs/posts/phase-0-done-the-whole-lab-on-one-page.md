@@ -1,9 +1,8 @@
 ---
 description: Phase 0 is done, so here's the whole lab on one page, a poster that draws itself from the lab's config files and can redraw any day since we started.
-date: 2026-11-16
+date: 2026-11-27
 authors: [lab]
 categories: [Foundations]
-draft: true
 ---
 
 # Phase 0 done: the whole lab on one page
@@ -75,7 +74,7 @@ The script was written with Claude Code, in the style of those r/homelab posters
 
 ## Where it's up to
 
-Phase 0 is done, apart from one small job: the temperature probe in the rack, which is my son's job. From here, an updated poster will close each phase's last post, so you can watch the dotted boxes turn green.
+Phase 0 is done, apart from one small job: the temperature probe in the rack, which my son and I will build together. From here, an updated poster will close each phase's last post, so you can watch the dotted boxes turn green.
 
 ## What it cost
 
