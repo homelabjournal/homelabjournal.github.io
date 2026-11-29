@@ -10,8 +10,9 @@ draft: true
 
 Our old desktop was still running Windows 7, with a graphics card loud enough to notice from across the room. Instead of throwing it out, I gave it a few cheap upgrades and a new job: it's now the machine we're building Linux From Scratch on, one package at a time.
 
-This one was all me, and I forgot to take any photos before the side went back on.
 <!-- more -->
+
+This one was all me, and I forgot to take any photos before the side went back on.
 
 ## What I started with
 
