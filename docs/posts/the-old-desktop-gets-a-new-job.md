@@ -3,7 +3,6 @@ description: Our old desktop from about 2009 got a used Xeon, 16GB of memory, a 
 date: 2026-11-30
 authors: [lab]
 categories: [Foundations]
-draft: true
 ---
 
 # The old desktop gets a new job
