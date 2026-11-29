@@ -8,13 +8,14 @@ draft: true
 
 # The old desktop gets a new job
 
-Our old desktop was still running Windows 7, with a graphics card loud enough to notice from across the room. Instead of throwing it out, we gave it a few cheap upgrades and a new job: it's now the machine we're building Linux From Scratch on, one package at a time.
+Our old desktop was still running Windows 7, with a graphics card loud enough to notice from across the room. Instead of throwing it out, I gave it a few cheap upgrades and a new job: it's now the machine we're building Linux From Scratch on, one package at a time.
 
+This one was all me, and I forgot to take any photos before the side went back on.
 <!-- more -->
 
-## What we started with
+## What I started with
 
-It's a tower from around 2009: an Asus board with an Intel i5-750, 4GB of memory, a loud Radeon graphics card, and a huge tower cooler left over from overclocking days. The board's own network port died years ago, so it already had a network card added. Three drives were inside, one of which we didn't know about until we opened it up (more on that below).
+It's a tower from around 2009: an Asus board with an Intel i5-750, 4GB of memory, a loud Radeon graphics card, and a huge tower cooler left over from overclocking days. The board's own network port died years ago, so it already had a network card added. Three drives were inside, one of which I didn't know about until I opened it up (more on that below).
 
 Before anything else, everything worth keeping came off its drives and onto the NAS. That was part of the [documents round-up](documents-7000-files-down-to-540.md), so every drive was clear to wipe.
 
@@ -44,9 +45,9 @@ A build that dies because of flaky memory looks exactly like a bug in the code, 
 
 A few BIOS settings matter for this job. The clock is set to UTC, which is what Linux expects. The drives run in AHCI mode, which is needed for the hot-swap bay later. Virtualisation is switched on, so it can run virtual machines too. It no longer stops at start-up if there's no keyboard plugged in, because it mostly runs without one. And it can be woken up over the network from the Mac and used from there, without walking to the study.
 
-The board is from about 2009 and so is its coin battery. If that dies, every setting goes back to default, so **we photographed every BIOS screen** and wrote the settings down.
+The board is from about 2009 and so is its coin battery. If that dies, every setting goes back to default, so **I photographed every BIOS screen** and wrote the settings down.
 
-## Things that bit us
+## Things that bit me
 
 **A drive we didn't know about.** There was a 240GB SSD in the case nobody remembered. It became the drive that the build runs from.
 
@@ -72,9 +73,9 @@ Where the DVD drive used to be, there's now a **hot-swap bay with two drive tray
 
 The parts that came out (the old chip and cooler, the 4GB of memory, the Radeon and the DVD drive) went into a labelled spares box, as drop-in backups for this board.
 
-## How we did it
+## How I did it
 
-The upgrade steps were written as a runbook with Claude before any parts arrived, in the order above, with what to check at each step. Every session goes into a build log: what we did, what broke and how we fixed it. That log turned into most of this post.
+The upgrade steps were written as a runbook with Claude before any parts arrived, in the order above, with what to check at each step. Every session goes into a build log: what I did, what broke and how I fixed it. That log turned into most of this post.
 
 ## Where it's up to
 
