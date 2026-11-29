@@ -86,7 +86,7 @@ The big news is that **LFS boots**. That's the next post.
 
 ## What it cost
 
-About £60 on eBay for the processor, SSD and memory, around £20 for the cooler, £39 for the fanless graphics card, and about £18 for screws and a set of small screwdrivers. The hot-swap bay was extra, and the drive inside the case was free.
+About £60 on eBay for the processor, SSD and memory, around £20 for the cooler, £39 for the fanless graphics card, and about £18 for screws and a set of small screwdrivers. The hot-swap bay was £65 with delivery, for the OS cartridges later, and the drive inside the case was free.
 
 ## What's next
 
