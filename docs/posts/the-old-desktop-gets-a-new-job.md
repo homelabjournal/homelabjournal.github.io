@@ -12,7 +12,7 @@ Our old desktop was still running Windows 7, with a graphics card loud enough to
 
 <!-- more -->
 
-This one was all me, and I forgot to take any photos before the side went back on.
+This one was all me, and I forgot to take any photos before the side went back on, so the only picture is of the outside.
 
 ## What I started with
 
@@ -71,6 +71,11 @@ The machine now has three drives, each with a role:
 We mostly use it as a server, over SSH from the Mac. A desktop for it is planned too, but as a showpiece for showing people what we built, not for everyday use.
 
 Where the DVD drive used to be, there's now a **hot-swap bay with two drive trays**. The idea is "OS cartridges": a cheap SSD with a whole other operating system on it, slotted in and booted on the real hardware while LFS stays untouched. The old 64GB SSD from inside the PC is the first one, for Kali Linux, which is coming later as part of a hacking lab. FreeBSD, Gentoo and Haiku are on the list after that.
+
+<figure markdown>
+![The front of the PC tower, where the DVD drive used to be: a two-bay hot-swap cage with one tray pulled out and its handle open, holding a 2.5-inch SSD](images/desktop-hot-swap-bay.jpg){ loading=lazy }
+<figcaption>The hot-swap bay, with the first "cartridge" half out of its tray.</figcaption>
+</figure>
 
 The parts that came out (the old chip and cooler, the 4GB of memory, the Radeon and the DVD drive) went into a labelled spares box, as drop-in backups for this board.
 
