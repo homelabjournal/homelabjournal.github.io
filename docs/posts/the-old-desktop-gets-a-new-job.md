@@ -27,7 +27,7 @@ Linux From Scratch (LFS) is a free book that walks you through building a comple
 The rule was to spend about £60 on used parts from eBay and stop there.
 
 - **A Xeon X3470 in place of the i5-750.** It's a server chip for the same socket: 4 cores and 8 threads instead of 4 and 4, and it uses the same power as the old chip, so the cooler and power supply could cope. Around £20.
-- **16GB of memory** in place of 4GB. The listing described two 8GB sticks, which this board can't use reliably, so the first job was counting what turned up: four 4GB sticks, exactly what we needed.
+- **16GB of memory** in place of 4GB, as four 4GB sticks. This board can't reliably use 8GB sticks, so four smaller ones it is.
 - **A used Samsung 860 PRO SSD** for LFS itself. Its health report says about four years of being switched on, with around 15% of its life used.
 - **A new tower cooler** in place of the old giant, which only existed for overclocking.
 - **A fanless graphics card** (a GeForce GT 1030) in place of the loud Radeon. With no fan on the card, the case's own exhaust fans went back in, set low. It's much quieter.
