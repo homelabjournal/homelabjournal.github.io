@@ -43,19 +43,9 @@ It has a release codename too: *silverstone*.
 
 Because everything is compiled here, it can be compiled for this exact processor. For the final system I used `-O2 -march=nehalem -pipe`, which tells the compiler it can use everything this 2009-era Xeon supports, plus a linker setting that stops programs loading libraries they don't actually use. The three packages everything else depends on (the C library, the compiler and the linker tools) kept the book's own settings. Custom flags there are the classic way to end up with a system that's subtly broken.
 
-## Things that bit me
+## The one that bit me
 
-Most of the trouble was nothing to do with Linux and everything to do with typing commands into the wrong place.
-
-**Building as the wrong user.** One build ran in the wrong terminal, as my own user instead of the special build user, so it quietly made an ordinary compiler instead of the cross-compiler. It failed at the install step, because the build user's folders were protected. The lesson stuck: one terminal per user, and check the prompt before every paste.
-
-**A password prompt that ate the rest.** Pasting a block that included a command asking for a password swallowed every line after it. Anything that asks for a password now goes on its own line.
-
-**Pasting the output back in.** At one point the output of a command got pasted back into the root shell by mistake. Some of its lines happened to be valid commands, and they emptied ten time-zone files, including the one for the UK. Nobody noticed until two days later, when Python's tests failed on them. Rebuilding them was easy once I knew. Finding it took some digging.
-
-**A package that never installed.** OpenSSL looked fine on the night, but a paste carried on past a failed step, and it never actually installed. That only came to light when Python couldn't find it the next day. It got rebuilt one step at a time, checking each one.
-
-**The compiler that wouldn't build.** The final GCC failed with hundreds of baffling errors. The cause was a known bug in the old copy of Gawk (a text-processing tool) from the temporary tools. The book builds a fresh Gawk just before GCC for exactly that reason, and that step had been skipped.
+**The compiler that wouldn't build.** The final GCC failed with hundreds of baffling errors. The cause was a known bug in the old copy of Gawk (a text-processing tool) left over from the temporary tools. The book builds a fresh Gawk just before GCC for exactly that reason, and that step had been skipped. Once Gawk was rebuilt, GCC built and passed its tests.
 
 ## How I did it
 
