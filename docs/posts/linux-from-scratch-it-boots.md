@@ -43,8 +43,6 @@ It has a release codename too: *silverstone*.
 
 Because everything is compiled here, it can be compiled for this exact processor. For the final system I used `-O2 -march=nehalem -pipe`, which tells the compiler it can use everything this 2009-era Xeon supports, plus a linker setting that stops programs loading libraries they don't actually use. The three packages everything else depends on (the C library, the compiler and the linker tools) kept the book's own settings. Custom flags there are the classic way to end up with a system that's subtly broken.
 
-I didn't go for `-O3` across the board. It makes bigger code, and on an old chip with small caches that can just as easily be slower. Rather than guess, the plan is to measure it properly later, one package at a time, built both ways and raced against each other.
-
 ## Things that bit me
 
 Most of the trouble was nothing to do with Linux and everything to do with typing commands into the wrong place.
