@@ -13,6 +13,8 @@ Linux From Scratch is a free book that shows you how to build a complete Linux s
 
 ## Why bother
 
+I'd wanted to do LFS for years and never made the time. The old desktop sitting there with nothing to do was what finally got me started.
+
 You can install a normal Linux in twenty minutes, so why build one by hand? Because every distribution hides the interesting part. Building LFS means meeting every piece of a working system: what each package does, why it has to be built in a particular order, and what breaks when you get it wrong. The book explains the "why" of every step, and that's the point. It's a learning project as much as a build.
 
 ## How it works
@@ -36,6 +38,12 @@ The book has its own unit of time, the **SBU**: how long one particular package 
 **The end of day four** was the finish: settings, the kernel, the boot loader, and a second save point just before the "stripping" step, which the book warns can leave a system unusable. Then the reboot. A boot menu, the kernel, systemd starting up, and a login prompt. **It booted on its own.** Every program on it was compiled on that machine, by me.
 
 It has a release codename too: *silverstone*.
+
+## Optimising for this machine
+
+Because everything is compiled here, it can be compiled for this exact processor. For the final system I used `-O2 -march=nehalem -pipe`, which tells the compiler it can use everything this 2009-era Xeon supports, plus a linker setting that stops programs loading libraries they don't actually use. The three packages everything else depends on (the C library, the compiler and the linker tools) kept the book's own settings. Custom flags there are the classic way to end up with a system that's subtly broken.
+
+I didn't go for `-O3` across the board. It makes bigger code, and on an old chip with small caches that can just as easily be slower. Rather than guess, the plan is to measure it properly later, one package at a time, built both ways and raced against each other.
 
 ## Things that bit me
 
@@ -62,6 +70,8 @@ LFS now boots alongside Fedora, from one menu. Since the first boot, it has gain
 - **SSH,** so I can use it from the Mac without walking to the study.
 - **curl,** and the chain of libraries it needs, so LFS can now download its own source code instead of borrowing Fedora.
 - **sudo,** so everyday building happens as an ordinary user, and only the install step runs as root.
+
+The first build followed the 13.1 book exactly. Since then I've moved to the latest stable release of everything, using the development version of the book for the instructions, starting with a round of security updates this week that also took the kernel from 7.1 to 7.3.
 
 There's a long road from here. It's mainly a server, used over SSH, but there's a desktop planned as a showpiece, with the over-the-top effects that old Linux desktops were famous for. There's also an empty second slot on the drive, ready for the next build.
 
