@@ -12,6 +12,8 @@ Write in the first person: "I" is me (dad), "we" is the two of us, and he is "my
 4. When it's ready, remove `draft: true`, run through the checklist below, and push.
 5. **One post a day at most.** To queue a post, give it a future `date` and remove `draft: true`: a future-dated post stays hidden, and the daily 07:00 (UTC) rebuild publishes it on its date. Space queued posts at least a day apart.
 
+Once per clone: `uv tool install pre-commit`, then `pre-commit install`. It runs gitleaks, which stops a commit that holds a password, key or token (`.github/workflows/secrets.yml` checks again on GitHub).
+
 Images go in `docs/posts/images/` (JPEG or PNG, under about 500KB each).
 
 ## Before publishing: the checklist
