@@ -16,6 +16,11 @@ We want to be able to break things in the lab without the rest of the family not
 
 It's a small mini PC with four network ports, a low-power Intel chip, 8GB of memory and a 128GB SSD. It cost £332. It sits on its own shelf in the rack, with room above it for its little fan.
 
+<figure markdown>
+![A small black mini PC with a finned case on a rack shelf, two network cables plugged in and their lights on, below a switch with a fan of coloured patch leads](images/firewall-in-the-rack.jpg){ loading=lazy }
+<figcaption>The firewall on its shelf under the switch. Two cables: one to the router, one to the switch.</figcaption>
+</figure>
+
 It runs **OPNsense**, which is free, open source and gets updates every couple of weeks. The other thing that sold me on it is that it has a proper API, so the rules can be written as code later on. More on that further down.
 
 We installed it together from a USB stick. Two things to know if you try it:
