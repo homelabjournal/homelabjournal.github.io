@@ -80,3 +80,5 @@ Next for the firewall is the big one, moving the whole house behind it. That nee
 ## What it cost
 
 £332 for the firewall. The switch could already do VLANs, and OPNsense is free.
+
+That's a lot more than it would have been not long ago. Memory and SSD prices have shot up over the past year, mostly because AI data centres are buying so much of it, and small PCs like this one have gone up with them. The box I picked first was £272 with twice the memory and storage, and by the time I came to buy, its price had roughly doubled. Similar new ones were £450 or more, so £332 for a smaller one was the best I could find. 8GB is plenty for a firewall anyway.
