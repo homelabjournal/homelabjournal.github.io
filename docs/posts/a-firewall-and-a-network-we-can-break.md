@@ -1,7 +1,6 @@
 ---
 description: We built our own firewall with OPNsense, my son set up a separate lab network behind it, and then he sat down at a laptop and tried to get from the lab into the house.
 date: 2026-12-23
-draft: true
 authors: [lab]
 categories: [Networking]
 ---

@@ -36,7 +36,8 @@ Posts follow the order things were actually done:
 8. Phase 0 wrap-up (published 27 Nov 2026): the lab poster (the public version from `build.py --public` in the lab repo; never the private one), how it builds itself, and how it grew. The dated public snapshots make the Instagram carousel. After this, an updated public poster goes in "Where it's up to" at the end of each phase
 9. The old desktop PC brought back to life, and its new job as the Linux From Scratch machine (published 30 Nov 2026)
 10. Linux From Scratch, the first OS on it (published 7 Dec)
-11. Then the firewall, the Pi cluster and the rest of the plan, as they happen (the firewall comes before LFS if it's in first)
+11. The firewall, the first lab network and the Servers network (queued for Wed 23 Dec)
+12. Then the firewall's rules as code, Home Assistant, the Pi cluster and the rest of the plan, as they happen
 
 ## Site features
 
